@@ -126,10 +126,6 @@ All trading activities are logged in the `logs/` directory for monitoring and an
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-This project is licensed under the MIT License.
-
 ## Support
 
 For issues and questions, please open an issue on GitHub.
